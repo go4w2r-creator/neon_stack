@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Stack — Arcade Game</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Yandex Games SDK -->
+    <script src="https://yandex.ru/games/sdk/v2"></script>
+</head>
+<body>
+    <div id="game-container">
+        <!-- UI Header -->
+        <div id="ui-header">
+            <div class="score-board">
+                <span class="label">СЧЕТ</span>
+                <span id="current-score">0</span>
+            </div>
+            <div class="score-board">
+                <span class="label">РЕКОРД</span>
+                <span id="best-score">0</span>
+            </div>
+            <button id="sound-btn" class="icon-btn" title="Звук">🔊</button>
+        </div>
+
+        <!-- Combo Popup -->
+        <div id="combo-popup" class="hidden">PERFECT! x2</div>
+
+        <!-- Canvas -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Start Screen Overlay -->
+        <div id="start-screen" class="overlay">
+            <div class="neon-card">
+                <h1 class="neon-title">NEON STACK</h1>
+                <p class="neon-subtitle">Строь высокую неоновую башню!<br>Точные попадания дают бонусы.</p>
+                <button id="start-btn" class="neon-btn">ИГРАТЬ</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen Overlay -->
+        <div id="gameover-screen" class="overlay hidden">
+            <div class="neon-card">
+                <h2 class="neon-title error">ИГРА ОКОНЧЕНА</h2>
+                <div class="stats-box">
+                    <p>Счет: <span id="final-score">0</span></p>
+                    <p>Лучший счет: <span id="final-best">0</span></p>
+                </div>
+                <button id="restart-btn" class="neon-btn">ЗАНОВО</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
